@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --bg: #f5f7fa;
+  --panel: #ffffff;
+  --panel-subtle: #f8fafc;
+  --text: #172536;
+  --text-subtle: #788697;
+  --text-soft: #526274;
+  --border: #e5eaf0;
+  --border-strong: #d4dde7;
+  --navy: #14263d;
+  --navy-soft: #1b3552;
+  --blue: #3676d6;
+  --blue-soft: #edf4ff;
+  --teal: #168b83;
+  --chart-grid: #e9eef3;
+  --shadow: 0 8px 28px rgb(26 44 66 / 5%);
+  color: var(--text);
+  background: var(--bg);
+}
+
+:root.dark {
+  color-scheme: dark;
+  --bg: #111a26;
+  --panel: #182432;
+  --panel-subtle: #1c2a39;
+  --text: #e7edf4;
+  --text-subtle: #9eacbb;
+  --text-soft: #bdc8d4;
+  --border: #293949;
+  --border-strong: #3a4c5e;
+  --navy: #101b29;
+  --navy-soft: #1a2a3d;
+  --blue: #78a9f2;
+  --blue-soft: #233650;
+  --teal: #51b8ad;
+  --chart-grid: #2c3a49;
+  --shadow: 0 8px 28px rgb(0 0 0 / 14%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--bg);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+a,
+label {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+label:focus-within {
+  outline: 3px solid color-mix(in srgb, var(--blue) 65%, transparent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #cfe1ff;
+  color: #14263d;
+}
